@@ -1,1 +1,1 @@
-prototype link:https://www.figma.com/community/file/1657294588958751415
+https://www.figma.com/board/iCOOn6sGmP8jVRjNoQs9Ie/12_COLUMN-GRID?t=PBYlEfO0hwJjA4M9-0
